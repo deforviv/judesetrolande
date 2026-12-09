@@ -28,7 +28,6 @@ const weddingWhatsAppNumber = '2290196156862'
 const navItems = [
   ['accueil', 'Accueil'],
   ['chanson', 'Notre chanson'],
-  ['histoire', 'Notre histoire'],
   ['details', 'Le détail'],
   ['programme', 'Programme'],
   ['galerie', 'Galerie'],
@@ -406,7 +405,7 @@ function App() {
             <p className="hero-quote">Deux vies, un amour, une alliance pour la vie.</p>
             <div className="hero-date-row">
               <p className="hero-date">23 décembre 2026</p>
-              <a className="scroll-cue" href="#histoire" aria-label="Faire défiler">
+              <a className="scroll-cue" href="#annonce" aria-label="Faire défiler">
                 <ChevronDown size={22} />
               </a>
             </div>
@@ -419,8 +418,8 @@ function App() {
               ))}
             </div>
             <div className="hero-actions">
-              <a className="button button-primary" href="#histoire">
-                Découvrir notre histoire
+              <a className="button button-primary" href="#annonce">
+                Découvrir notre annonce
               </a>
               <a className="button button-outline" href="#rsvp">
                 Confirmer ma présence
@@ -524,41 +523,7 @@ function App() {
           </motion.div>
         </section>
 
-        <motion.section
-          id="histoire"
-          className="story section"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.18 }}
-          transition={{ duration: 0.7 }}
-        >
-          <div className="story-photo">
-            <img
-              src="/judes-rolande-apres-musique.webp"
-              alt="Judes et Rolande assis côte à côte"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div className="story-copy">
-            <p className="eyebrow">Bienvenue</p>
-            <h2>Notre histoire</h2>
-            <p className="story-lead">
-              Chaque histoire d’amour est unique. Voici celle que nous avons hâte de
-              célébrer avec vous.
-            </p>
-            <p>
-              [Texte provisoire — racontez ici votre rencontre, le lieu, le moment où
-              tout a commencé et les souvenirs qui vous ont rapprochés.]
-            </p>
-            <p>
-              [Texte provisoire — partagez ici les étapes importantes de votre
-              histoire, puis vos projets pour l’avenir.]
-            </p>
-            <p className="signature">Judes &amp; Rolande</p>
-          </div>
-        </motion.section>
-
+        
         <section id="annonce" className="invitation-section section" aria-labelledby="invitation-title">
           <motion.div
             className="invitation-layout"
