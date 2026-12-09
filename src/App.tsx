@@ -20,7 +20,7 @@ import {
   Play,
   X,
 } from 'lucide-react'
-import invitationImage from '../Annonce de mariage en tons bronze@1,25x.png'
+import invitationImage from './assets/annonce-mariage.webp'
 import './App.css'
 
 const weddingWhatsAppNumber = '2290196156862'
@@ -36,7 +36,7 @@ const navItems = [
 ]
 
 const galleryPhotos = Object.entries(
-  import.meta.glob<string>('../galerie/*.{jpeg,png}', {
+  import.meta.glob<string>('../galerie/*.webp', {
     eager: true,
     import: 'default',
     query: '?url',
@@ -50,15 +50,15 @@ const galleryPhotos = Object.entries(
 
 const heroSlides = [
   {
-    src: '/mariage-judes-rolande.png',
+    src: '/mariage-judes-rolande.webp',
     alt: 'Judes et Rolande le jour de leur mariage',
   },
   {
-    src: '/rolande-portrait.png',
+    src: '/rolande-portrait.webp',
     alt: 'Portrait de Rolande',
   },
   {
-    src: '/judes-portrait.png',
+    src: '/judes-portrait.webp',
     alt: 'Portrait de Judes',
   },
 ]
@@ -212,7 +212,7 @@ function App() {
     try {
       const response = await fetch(invitationImage)
       const imageBlob = await response.blob()
-      const imageFile = new File([imageBlob], 'Annonce de mariage - Judes et Rolande.png', {
+      const imageFile = new File([imageBlob], 'Annonce de mariage - Judes et Rolande.webp', {
         type: imageBlob.type || 'image/png',
       })
       if (navigator.canShare?.({ files: [imageFile] })) {
@@ -371,6 +371,8 @@ function App() {
                 key={heroSlides[heroIndex].src}
                 src={heroSlides[heroIndex].src}
                 alt={heroSlides[heroIndex].alt}
+                loading={heroIndex === 0 ? 'eager' : 'lazy'}
+                fetchPriority={heroIndex === 0 ? 'high' : 'auto'}
                 initial={{ opacity: 0, scale: 1.045 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 1.02 }}
@@ -531,8 +533,10 @@ function App() {
         >
           <div className="story-photo">
             <img
-              src="/judes-rolande-apres-musique.png"
+              src="/judes-rolande-apres-musique.webp"
               alt="Judes et Rolande assis côte à côte"
+              loading="lazy"
+              decoding="async"
             />
           </div>
           <div className="story-copy">
@@ -573,7 +577,7 @@ function App() {
                 <a
                   className="invitation-action invitation-action-primary"
                   href={invitationImage}
-                  download="Annonce de mariage - Judes et Rolande.png"
+                  download="Annonce de mariage - Judes et Rolande.webp"
                 >
                   <Download size={16} aria-hidden="true" />
                   Télécharger l’affiche
@@ -621,7 +625,7 @@ function App() {
           </motion.div>
           <motion.div className="weekend" initial={{ opacity: 0, scale: 0.97, y: 22 }} whileInView={{ opacity: 1, scale: 1, y: 0 }} viewport={{ once: false, amount: 0.12 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
             <article className="weekend-card">
-              <img src="/accueil-invites.jpg" alt="" loading="lazy" decoding="async" />
+              <img src="/accueil-invites.webp" alt="" loading="lazy" decoding="async" />
               <span className="weekend-card-number">01</span>
               <div className="weekend-card-content">
                 <h3>La rencontre</h3>
@@ -630,7 +634,7 @@ function App() {
               </div>
             </article>
             <article className="weekend-card">
-              <img src="/mairie-cotonou.jpg" alt="" loading="lazy" decoding="async" />
+              <img src="/mairie-cotonou.webp" alt="" loading="lazy" decoding="async" />
               <span className="weekend-card-number">02</span>
               <div className="weekend-card-content">
                 <h3>La cérémonie civile</h3>
@@ -639,7 +643,7 @@ function App() {
               </div>
             </article>
             <article className="weekend-card weekend-card-religious">
-              <img src="/impact-centre-chretien.jpg" alt="" loading="lazy" decoding="async" />
+              <img src="/impact-centre-chretien.webp" alt="" loading="lazy" decoding="async" />
               <span className="weekend-card-number">03</span>
               <div className="weekend-card-content">
                 <h3>La cérémonie religieuse</h3>
@@ -648,7 +652,7 @@ function App() {
               </div>
             </article>
             <article className="weekend-card">
-              <img src="/mariage-judes-rolande.png" alt="" loading="lazy" decoding="async" />
+              <img src="/mariage-judes-rolande.webp" alt="" loading="lazy" decoding="async" />
               <span className="weekend-card-number">04</span>
               <div className="weekend-card-content">
                 <h3>La célébration</h3>

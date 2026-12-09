@@ -1155,8 +1155,10 @@ footer span {
 
 @media (max-width: 900px) {
   .back-to-top {
-    right: 18px;
-    bottom: calc(18px + env(safe-area-inset-bottom));
+    right: max(20px, calc(16px + env(safe-area-inset-right)));
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    width: 52px;
+    height: 52px;
   }
 
   .header {
