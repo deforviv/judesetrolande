@@ -43,6 +43,7 @@ const galleryPhotos = Object.entries(
   }),
 )
   .sort(([first], [second]) => first.localeCompare(second, 'fr', { numeric: true }))
+  .filter((_, index) => ![6, 8, 10].includes(index))
   .map(([, src], index) => ({
     src,
     alt: 'Photo de Judes et Rolande — souvenir ' + String(index + 1).padStart(2, '0'),
