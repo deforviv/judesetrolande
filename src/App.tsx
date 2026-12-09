@@ -837,10 +837,12 @@ function App() {
             exit={{ opacity: 0 }}
             onClick={() => setLightbox(null)}
           >
-            <button type="button" aria-label="Fermer" onClick={() => setLightbox(null)}>
-              <X size={24} />
-            </button>
-            <img className="gallery-lightbox-image" src={lightbox.src} alt={lightbox.alt} />
+            <div className="lightbox-content" onClick={(event) => event.stopPropagation()}>
+              <button className="lightbox-close" type="button" aria-label="Fermer" onClick={() => setLightbox(null)}>
+                <X size={24} />
+              </button>
+              <img className="gallery-lightbox-image" src={lightbox.src} alt={lightbox.alt} />
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
