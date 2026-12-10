@@ -551,8 +551,8 @@ function App() {
               <div className="invitation-actions">
                 <a
                   className="invitation-action invitation-action-primary"
-                  href={invitationImage}
-                  download="Annonce de mariage - Judes et Rolande.webp"
+                  href="/annonce-mariage.png"
+                  download="Annonce de mariage - Judes et Rolande.png"
                 >
                   <Download size={16} aria-hidden="true" />
                   Télécharger l’affiche
