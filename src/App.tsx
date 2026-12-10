@@ -69,50 +69,59 @@ type LyricCaption = {
 }
 
 const lyricCaptions: LyricCaption[] = [
-  { start: 14.7, text: 'Aujourd’hui est un jour de bonheur,' },
-  { start: 18.82, text: 'Deux âmes, une promesse, un seul cœur.' },
-  { start: 23.1, text: 'Judes et Rolande, devant Dieu réunis,' },
-  { start: 27.98, text: 'Que cette union dure toute la vie.' },
-  { start: 30, text: 'Judes a trouvé son bonheur auprès de Rolande,' },
-  { start: 34.84, text: 'Deux cœurs amoureux, une histoire magnifique.' },
-  { start: 40, text: 'Dans les joies, dans les peines, vous marcherez ensemble,' },
-  { start: 44.16, text: 'Avec la foi en Dieu, rien ne vous désassemble.' },
-  { start: 48.72, text: 'Aujourd’hui, vous écrivez une nouvelle histoire,' },
-  { start: 57.26, text: 'Un amour éternel, une même trajectoire.' },
-  { start: 63.58, text: 'Judes et Rolande, oh oh oh !' },
-  { start: 65.58, text: 'Que Dieu bénisse votre amour !' },
-  { start: 71.66, text: 'Judes et Rolande, oh oh oh !' },
-  { start: 76.22, text: 'Restez unis pour toujours !' },
-  { start: 79.82, text: 'Main dans la main, cœur contre cœur,' },
-  { start: 82.52, text: 'Que votre maison déborde de bonheur.' },
-  { start: 87.74, text: 'Un seul amour, une seule famille,' },
-  { start: 90.36, text: 'Que Dieu vous accompagne toute la vie !' },
-  { start: 96.5, text: 'Mael, le grand frère, Nathan, le petit,' },
-  { start: 100.72, text: 'Deux beaux cadeaux, deux trésors de la vie.' },
-  { start: 104.74, text: 'Que leur enfance soit remplie de bonheur,' },
-  { start: 108.96, text: 'Et qu’ils grandissent entourés de votre amour.' },
-  { start: 112.56, text: 'Papa et maman, restez toujours unis,' },
-  { start: 116.68, text: 'Vous êtes leur exemple, leur plus belle harmonie.' },
-  { start: 120.92, text: 'Comme il est écrit dans Genèse deux, verset vingt-quatre :' },
-  { start: 124.66, text: '« L’homme quittera son père et sa mère,' },
-  { start: 126.66, text: 'S’attachera à sa femme,' },
-  { start: 128.86, text: 'Et les deux deviendront une seule chair. »' },
-  { start: 136.88, text: 'Que cette parole soit votre fondation,' },
-  { start: 141.94, text: 'Que Dieu demeure au cœur de votre maison.' },
-  { start: 144.44, text: 'Judes et Rolande, oh oh oh !' },
-  { start: 148.7, text: 'Que Dieu bénisse votre amour !' },
-  { start: 152.44, text: 'Mael et Nathan, chantez avec nous !' },
-  { start: 156.68, text: 'Aujourd’hui, c’est la fête de l’amour !' },
-  { start: 160.44, text: 'Le vingt-trois décembre, un jour béni,' },
-  { start: 163.16, text: 'Deux belles promesses, unis pour la vie !' },
-  { start: 166.44, text: 'Judes et Rolande, que le bonheur vous sourie,' },
-  { start: 171.44, text: 'Et que Dieu garde votre famille !' },
-  { start: 175.12, text: 'Judes et Rolande…' },
-  { start: 181.3, text: 'Pour aujourd’hui, pour demain,' },
-  { start: 184.34, text: 'Et pour toute la vie.' },
-  { start: 185.5, text: 'Amen !' },
+  { start: 1, text: 'Aujourd’hui est un jour de bonheur,' },
+  { start: 3.64, text: 'Deux âmes, une promesse, un seul cœur.' },
+  { start: 6.3, text: 'Judes et Rolande, devant Dieu réunis,' },
+  { start: 8.28, text: 'Que cette union dure toute la vie.' },
+  { start: 10.4, text: 'Aujourd’hui est un jour de bonheur,' },
+  { start: 13.22, text: 'Deux âmes, une promesse, un seul cœur.' },
+  { start: 15.56, text: 'Judes et Rolande, devant Dieu réunis,' },
+  { start: 17.36, text: 'Que cette union dure toute la vie.' },
+  { start: 20.14, text: 'Judes a trouvé son bonheur auprès de Rolande,' },
+  { start: 26.64, text: 'Deux cœurs amoureux, une histoire magnifique.' },
+  { start: 29.22, text: 'Dans les joies, dans les peines, vous marcherez ensemble,' },
+  { start: 32.96, text: 'Avec la foi en Dieu, rien ne vous désassemble.' },
+  { start: 38.62, text: 'Aujourd’hui, vous écrivez une nouvelle histoire,' },
+  { start: 42.56, text: 'Un amour éternel, une même trajectoire.' },
+  { start: 48.08, text: 'Judes et Rolande, oh oh oh !' },
+  { start: 51.5, text: 'Que Dieu bénisse votre amour !' },
+  { start: 56.54, text: 'Judes et Rolande, oh oh oh !' },
+  { start: 60.5, text: 'Restez unis pour toujours !' },
+  { start: 65.36, text: 'Main dans la main, cœur contre cœur,' },
+  { start: 70, text: 'Que votre maison déborde de bonheur.' },
+  { start: 75.5, text: 'Un seul amour, une seule famille,' },
+  { start: 80, text: 'Que Dieu vous accompagne toute la vie !' },
+  { start: 84.86, text: 'Que chaque matin vous apporte la joie,' },
+  { start: 87.46, text: 'Que votre amour grandisse au fil des mois.' },
+  { start: 89.96, text: 'Dans les moments heureux comme dans les épreuves,' },
+  { start: 92.06, text: 'Que votre amour reste fort et se renouvelle.' },
+  { start: 94.5, text: 'Marchez ensemble, guidés par la foi,' },
+  { start: 96.76, text: 'Et que Dieu soit toujours au centre de vos choix.' },
+  { start: 99.22, text: 'Comme il est écrit dans Genèse deux, verset vingt-quatre :' },
+  { start: 102.7, text: '« L’homme quittera son père et sa mère,' },
+  { start: 105.36, text: 'S’attachera à sa femme,' },
+  { start: 108, text: 'Et les deux deviendront une seule chair. »' },
+  { start: 110.48, text: 'Que cette parole soit votre fondation,' },
+  { start: 113.22, text: 'Que Dieu demeure au cœur de votre maison.' },
+  { start: 122.18, text: 'Judes et Rolande, oh oh oh !' },
+  { start: 126, text: 'Que Dieu bénisse votre amour !' },
+  { start: 131.5, text: 'Judes et Rolande, oh oh oh !' },
+  { start: 135, text: 'Restez unis pour toujours !' },
+  { start: 140.6, text: 'Main dans la main, cœur contre cœur,' },
+  { start: 145.18, text: 'Que votre maison déborde de bonheur.' },
+  { start: 149.58, text: 'Un seul amour, une seule famille,' },
+  { start: 151.96, text: 'Que Dieu vous accompagne toute la vie !' },
+  { start: 157.16, text: 'Judes et Rolande, chantez avec nous !' },
+  { start: 159.68, text: 'Aujourd’hui, c’est la fête de l’amour !' },
+  { start: 163.16, text: 'Le vingt-trois décembre, un jour béni,' },
+  { start: 166.44, text: 'Deux belles promesses, unis pour la vie !' },
+  { start: 171.44, text: 'Judes et Rolande, que le bonheur vous sourie,' },
+  { start: 175.12, text: 'Et que Dieu garde votre union !' },
+  { start: 178, text: 'Judes et Rolande…' },
+  { start: 179.2, text: 'Pour aujourd’hui, pour demain,' },
+  { start: 180.6, text: 'Et pour toute la vie.' },
+  { start: 181.7, text: 'Amen !' },
 ]
-
 function getCountdown() {
   const wedding = new Date('2026-12-23T09:00:00+01:00').getTime()
   const distance = Math.max(wedding - Date.now(), 0)
@@ -506,7 +515,7 @@ function App() {
               <a
                 className="song-download song-download-primary"
                 href="/chanson-judes-rolande.mp3"
-                download="Deux belles promesses - Judes et Rolande.mp3"
+                download="Une Seule Chair - La Bénédiction de l'Union - Treblo.mp3"
               >
                 <Download size={15} aria-hidden="true" />
                 Télécharger la chanson
@@ -514,7 +523,7 @@ function App() {
               <a
                 className="song-download"
                 href="/paroles-deux-belles-promesses-judes-rolande.pdf"
-                download="Paroles - Deux belles promesses.pdf"
+                download="Paroles - Une Seule Chair - Judes et Rolande.pdf"
               >
                 <Download size={15} aria-hidden="true" />
                 Télécharger les paroles
